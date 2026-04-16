@@ -1,0 +1,26 @@
+{
+  "name": "Pokemon",
+  "slug": "pokemon",
+  "fields": [
+    {
+      "fieldname": "name",
+      "fieldtype": "Data",
+      "label": "Name"
+    },
+    {
+      "fieldname": "base_experience",
+      "fieldtype": "Data",
+      "label": "Base Experience"
+    },
+    {
+      "fieldname": "height",
+      "fieldtype": "Data",
+      "label": "Height"
+    },
+    {
+      "fieldname": "weight",
+      "fieldtype": "Data",
+      "label": "Weight"
+    }
+  ]
+}

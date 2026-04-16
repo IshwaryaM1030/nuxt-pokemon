@@ -1,0 +1,9 @@
+query Pokemons {
+  pokemon(limit: 20, order_by: {id: asc}) {
+    id
+    name
+    base_experience
+    height
+    weight
+  }
+}

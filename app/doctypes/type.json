@@ -1,0 +1,16 @@
+{
+  "name": "Type",
+  "slug": "type",
+  "fields": [
+    {
+      "fieldname": "id",
+      "fieldtype": "Data",
+      "label": "ID"
+    },
+    {
+      "fieldname": "name",
+      "fieldtype": "Data",
+      "label": "Name"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+query Pokemon($id: Int!) {
+  pokemon(where: {id: {_eq: $id}}, limit: 1) {
+    id
+    name
+    base_experience
+    height
+    weight
+  }
+}

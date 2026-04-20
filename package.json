@@ -10,12 +10,12 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
-    "@stonecrop/desktop": "link:/home/dell/StoneCrop/stonecrop/desktop",
-    "@stonecrop/graphql-client": "link:/home/dell/StoneCrop/stonecrop/graphql_client",
-    "@stonecrop/graphql-middleware": "link:/home/dell/StoneCrop/stonecrop/graphql_middleware",
+    "@stonecrop/desktop": "^0.10.16",
+    "@stonecrop/graphql-client": "^0.10.16",
+    "@stonecrop/graphql-middleware": "^0.10.16",
     "@stonecrop/nuxt": "^0.10.16",
-    "@stonecrop/schema": "link:/home/dell/StoneCrop/stonecrop/schema",
-    "@stonecrop/stonecrop": "link:/home/dell/StoneCrop/stonecrop/stonecrop",
+    "@stonecrop/schema": "^0.10.16",
+    "@stonecrop/stonecrop": "^0.10.16",
     "nuxt": "^4.4.2",
     "nuxt-graphql-middleware": "^5.4.0",
     "vue": "^3.5.32",
